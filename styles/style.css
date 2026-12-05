@@ -219,3 +219,36 @@ ol {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.button {
+  min-block-size: 34px;
+  border: 1px solid currentColor;
+  padding: 0 8px;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.search-form__submit-button {
+  align-self: flex-end;
+  inline-size: 194px;
+}
+
+.more-button {
+  inline-size: 100%;
+  margin-block-start: 30px;
+}
+
+.button:hover,
+.content__card-link:hover,
+.search-form__label:hover .search-form__checkbox ~ .search-form__label-text {
+  text-decoration: underline;
+}
+
+.button:active,
+.content__card-link:active,
+.content__card-link_current {
+  background-color: #545050;
+}
